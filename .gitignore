@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.env
+.env.*
+!.env.example
+BhookhaBuddy_videos/
+Session Transcripts/
