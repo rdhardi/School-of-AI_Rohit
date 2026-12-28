@@ -1,6 +1,6 @@
 # School of AI - Rohit
 
-My week2 assignments.
+My week 2 assignments.
 
 ## Food Finder (Chrome extension)
 
