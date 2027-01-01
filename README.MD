@@ -1,6 +1,11 @@
 # School of AI - Rohit
 
-My week 2 assignment.
+My weekly assignments. Each week has its own folder.
+
+| Week | Project | What it does |
+| --- | --- | --- |
+| 2 | [Food Finder](Session2/FoodFinder) | Finds food on a webpage, highlights it in blue, and shows its cuisine on right-click |
+| 3 | [BhookhaBuddy 2.0](Session3/BhookhaBuddy2.0) | An AI agent that finds the top food category on a page, lets you pick a food, and shows its recipe |
 
 ## Food Finder (Chrome extension)
 
